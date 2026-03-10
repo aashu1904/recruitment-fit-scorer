@@ -1,0 +1,3 @@
+cd "c:\Users\Ayush Prabhat\Desktop\project2\recruitment_fit_scorer"
+.\.venv\Scripts\Activate.ps1
+python -m streamlit run app.py

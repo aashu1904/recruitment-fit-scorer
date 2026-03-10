@@ -1,0 +1,26 @@
+{
+  "candidates": [
+    {
+      "name": "Rahul",
+      "skills": ["Python", "Machine Learning", "SQL", "Data Analysis"],
+      "experience": 3,
+      "education": "B.Tech",
+      "certifications": ["AWS Certified Cloud Practitioner", "DBT Certified Developer"]
+    },
+    {
+      "name": "Ayush",
+      "skills": ["Python", "SQL", "Machine Learning"],
+      "experience": 2,
+      "education": "B.Tech",
+      "certifications": []
+    },
+    {
+      "name": "Amit",
+      "skills": ["R", "Statistics", "Excel"],
+      "experience": 1,
+      "education": "B.Sc",
+      "certifications": []
+    }
+  ]
+}
+
